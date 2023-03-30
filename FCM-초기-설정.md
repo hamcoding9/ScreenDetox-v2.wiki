@@ -1,4 +1,3 @@
-# FCM 초기 설정
 ### 1. Firebase SDK 추가
 * 앱 수준 Gradle 파일에 Firebase 클라우드 메시징 Android 라이브러리 종속 항목 추가
 
